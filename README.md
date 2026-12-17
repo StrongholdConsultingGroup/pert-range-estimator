@@ -45,3 +45,4 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 | Version | Date | Notes |
 |---|---|---|
 | 1.0 | December 2026 | First release. |
+| update | December 2026 | Entry cells are now pale green instead of yellow. Safer range formula (same results) for older Excel versions. |
