@@ -1,5 +1,7 @@
 # PERT Range Estimator (Excel)
 
+**Current version:** 1.1 (2026-12-17). Each file shows its version, release date and what changed on the ReadMe tab (VERSION section).
+
 Three-point (PERT) estimating made simple. For each one-time cost, operating cost and benefit, enter a low, most likely and high figure (in dollars or hours), with optional notes on what each assumes. Get a single-point estimate to plan with, a likely range, and a budget at the confidence level you choose.
 
 A free tool from **[Stronghold Consulting Group](https://strongholdconsulting.group/)**. No macros, licensed under CC BY 4.0.
@@ -46,3 +48,5 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 |---|---|---|
 | 1.0 | December 2026 | First release. |
 | update | December 2026 | Entry cells are now pale green instead of yellow. Safer range formula (same results) for older Excel versions. |
+
+| 1.1 | 2026-12-17 | Entry cells are pale green instead of yellow; safer range formula for older Excel. New VERSION section on the ReadMe. |
